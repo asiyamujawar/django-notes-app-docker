@@ -1,0 +1,10 @@
+Steps for running:
+
+1. Clone the repo
+2. cd django-notes-app-docker
+3. docker-compose up --build
+4. Open browser http://localhost
+5. If (4) doesn't load then: http://localhost:8000
+6. For Admin Panel: http://localhost/admin
+
+ 
